@@ -1,0 +1,73 @@
+product_id,category,brand,product_name,material,color,size,price,features
+P001,Footwear,Apex,Sneakers,Synthetic,Black,Medium,499,Cushioned sole; Breathable
+P002,Footwear,Nova,Loafers,Leather,Blue,Medium,1499,Slip-on; Padded insole
+P003,Clothing,UrbanCraft,T-Shirt,Cotton,Red,Medium,2999,Round neck; Short sleeves
+P004,Clothing,Peak,Shirt,Cotton blend,Green,Medium,5999,Button front; Full sleeves
+P005,Electronics,Everwell,Headphones,Plastic,Grey,Medium,1299,Wireless; Over-ear
+P006,Electronics,Haven,Speaker,Metal,White,Medium,2499,Bluetooth; Portable
+P007,Home,Kora,Table Lamp,Metal,Brown,Medium,4499,Adjustable arm; LED bulb
+P008,Home,Elm,Bottle,Stainless steel,Navy,Medium,799,Insulated; Leak-resistant
+P009,Accessories,Brightline,Backpack,Polyester,Beige,Medium,1999,Laptop compartment; Zipper closure
+P010,Accessories,Orbit,Watch,Silicone,Olive,Medium,3499,Digital display; Adjustable strap
+P011,Footwear,Apex,Sneakers,Synthetic,Black,Large,499,Cushioned sole; Breathable
+P012,Footwear,Nova,Loafers,Leather,Blue,Large,1499,Slip-on; Padded insole
+P013,Clothing,UrbanCraft,T-Shirt,Cotton,Red,Large,2999,Round neck; Short sleeves
+P014,Clothing,Peak,Shirt,Cotton blend,Green,Large,5999,Button front; Full sleeves
+P015,Electronics,Everwell,Headphones,Plastic,Grey,Large,1299,Wireless; Over-ear
+P016,Electronics,Haven,Speaker,Metal,White,Large,2499,Bluetooth; Portable
+P017,Home,Kora,Table Lamp,Metal,Brown,Large,4499,Adjustable arm; LED bulb
+P018,Home,Elm,Bottle,Stainless steel,Navy,Large,799,Insulated; Leak-resistant
+P019,Accessories,Brightline,Backpack,Polyester,Beige,Large,1999,Laptop compartment; Zipper closure
+P020,Accessories,Orbit,Watch,Silicone,Olive,Large,3499,Digital display; Adjustable strap
+P021,Footwear,Apex,Sneakers,Synthetic,Black,Small,499,Cushioned sole; Breathable
+P022,Footwear,Nova,Loafers,Leather,Blue,Small,1499,Slip-on; Padded insole
+P023,Clothing,UrbanCraft,T-Shirt,Cotton,Red,Small,2999,Round neck; Short sleeves
+P024,Clothing,Peak,Shirt,Cotton blend,Green,Small,5999,Button front; Full sleeves
+P025,Electronics,Everwell,Headphones,Plastic,Grey,Small,1299,Wireless; Over-ear
+P026,Electronics,Haven,Speaker,Metal,White,Small,2499,Bluetooth; Portable
+P027,Home,Kora,Table Lamp,Metal,Brown,Small,4499,Adjustable arm; LED bulb
+P028,Home,Elm,Bottle,Stainless steel,Navy,Small,799,Insulated; Leak-resistant
+P029,Accessories,Brightline,Backpack,Polyester,Beige,Small,1999,Laptop compartment; Zipper closure
+P030,Accessories,Orbit,Watch,Silicone,Olive,Small,3499,Digital display; Adjustable strap
+P031,Footwear,Apex,Sneakers,Synthetic,Black,One size,499,Cushioned sole; Breathable
+P032,Footwear,Nova,Loafers,Leather,Blue,One size,1499,Slip-on; Padded insole
+P033,Clothing,UrbanCraft,T-Shirt,Cotton,Red,One size,2999,Round neck; Short sleeves
+P034,Clothing,Peak,Shirt,Cotton blend,Green,One size,5999,Button front; Full sleeves
+P035,Electronics,Everwell,Headphones,Plastic,Grey,One size,1299,Wireless; Over-ear
+P036,Electronics,Haven,Speaker,Metal,White,One size,2499,Bluetooth; Portable
+P037,Home,Kora,Table Lamp,Metal,Brown,One size,4499,Adjustable arm; LED bulb
+P038,Home,Elm,Bottle,Stainless steel,Navy,One size,799,Insulated; Leak-resistant
+P039,Accessories,Brightline,Backpack,Polyester,Beige,One size,1999,Laptop compartment; Zipper closure
+P040,Accessories,Orbit,Watch,Silicone,Olive,One size,3499,Digital display; Adjustable strap
+P041,Footwear,Apex,Sneakers,Synthetic,Black,UK 8,499,Cushioned sole; Breathable
+P042,Footwear,Nova,Loafers,Leather,Blue,UK 8,1499,Slip-on; Padded insole
+P043,Clothing,UrbanCraft,T-Shirt,Cotton,Red,UK 8,2999,Round neck; Short sleeves
+P044,Clothing,Peak,Shirt,Cotton blend,Green,UK 8,5999,Button front; Full sleeves
+P045,Electronics,Everwell,Headphones,Plastic,Grey,UK 8,1299,Wireless; Over-ear
+P046,Electronics,Haven,Speaker,Metal,White,UK 8,2499,Bluetooth; Portable
+P047,Home,Kora,Table Lamp,Metal,Brown,UK 8,4499,Adjustable arm; LED bulb
+P048,Home,Elm,Bottle,Stainless steel,Navy,UK 8,799,Insulated; Leak-resistant
+P049,Accessories,Brightline,Backpack,Polyester,Beige,UK 8,1999,Laptop compartment; Zipper closure
+P050,Accessories,Orbit,Watch,Silicone,Olive,UK 8,3499,Digital display; Adjustable strap
+P051,Footwear,Apex,Sneakers,Synthetic,Black,UK 9,499,Cushioned sole; Breathable
+P052,Footwear,Nova,Loafers,Leather,Blue,UK 9,1499,Slip-on; Padded insole
+P053,Clothing,UrbanCraft,T-Shirt,Cotton,Red,UK 9,2999,Round neck; Short sleeves
+P054,Clothing,Peak,Shirt,Cotton blend,Green,UK 9,5999,Button front; Full sleeves
+P055,Electronics,Everwell,Headphones,Plastic,Grey,UK 9,1299,Wireless; Over-ear
+P056,Electronics,Haven,Speaker,Metal,White,UK 9,2499,Bluetooth; Portable
+P057,Home,Kora,Table Lamp,Metal,Brown,UK 9,4499,Adjustable arm; LED bulb
+P058,Home,Elm,Bottle,Stainless steel,Navy,UK 9,799,Insulated; Leak-resistant
+P059,Accessories,Brightline,Backpack,Polyester,Beige,UK 9,1999,Laptop compartment; Zipper closure
+P060,Accessories,Orbit,Watch,Silicone,Olive,UK 9,3499,Digital display; Adjustable strap
+P061,Footwear,Apex,Sneakers,Synthetic,Black,UK 10,499,Cushioned sole; Breathable
+P062,Footwear,Nova,Loafers,Leather,Blue,UK 10,1499,Slip-on; Padded insole
+P063,Clothing,UrbanCraft,T-Shirt,Cotton,Red,UK 10,2999,Round neck; Short sleeves
+P064,Clothing,Peak,Shirt,Cotton blend,Green,UK 10,5999,Button front; Full sleeves
+P065,Electronics,Everwell,Headphones,Plastic,Grey,UK 10,1299,Wireless; Over-ear
+P066,Electronics,Haven,Speaker,Metal,White,UK 10,2499,Bluetooth; Portable
+P067,Home,Kora,Table Lamp,Metal,Brown,UK 10,4499,Adjustable arm; LED bulb
+P068,Home,Elm,Bottle,Stainless steel,Navy,UK 10,799,Insulated; Leak-resistant
+P069,Accessories,Brightline,Backpack,Polyester,Beige,UK 10,1999,Laptop compartment; Zipper closure
+P070,Accessories,Orbit,Watch,Silicone,Olive,UK 10,3499,Digital display; Adjustable strap
+P071,Footwear,Apex,Sneakers,Synthetic,Black,30 cm,499,Cushioned sole; Breathable
+P072,Footwear,Nova,Loafers,Leather,Blue,30 cm,1499,Slip-on; Padded insole

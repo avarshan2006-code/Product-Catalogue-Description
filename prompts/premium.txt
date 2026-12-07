@@ -1,0 +1,1 @@
+Create only an accurate Premium product title and 60–90 word description using attributes supplied in the row. Do not invent facts or unverifiable claims. Output JSON with title, description, and exactly five keywords.
