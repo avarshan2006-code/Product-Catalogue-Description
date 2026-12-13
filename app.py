@@ -1,6 +1,6 @@
 import json
 import os
-import re
+import time
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -173,20 +173,28 @@ def call_groq(row: pd.Series, tone: str, api_key: str, model: str) -> Dict[str, 
         raise RuntimeError("The Groq Python package is not installed.")
     client = Groq(api_key=api_key)
     system, user = build_prompt(row, tone)
-    response = client.chat.completions.create(
-        model=model,
-        messages=[
-            {"role": "system", "content": system},
-            {"role": "user", "content": user},
-        ],
-        temperature=0.2,
-        response_format={"type": "json_object"},
-    )
-    raw = response.choices[0].message.content
-    if not raw or not raw.strip():
-        raise ValueError("Groq returned an empty response.")
-    return extract_json_object(raw)
 
+    for attempt in range(4):
+        try:
+            response = client.chat.completions.create(
+                model=model,
+                messages=[
+                    {"role": "system", "content": system},
+                    {"role": "user", "content": user},
+                ],
+                temperature=0.2,
+                response_format={"type": "json_object"},
+            )
+            raw = response.choices[0].message.content
+            if not raw or not raw.strip():
+                raise ValueError("Groq returned an empty response.")
+            time.sleep(2.1)
+            return extract_json_object(raw)
+        except Exception as exc:
+            if "429" in str(exc) and attempt < 3:
+                time.sleep(10 * (attempt + 1))
+                continue
+            raise
 
 def validate_generated(result: Dict[str, object], row: pd.Series) -> tuple[str, str, str, List[str]]:
     title = normalize_text(result.get("title", ""))
