@@ -51,7 +51,7 @@ def get_groq_model() -> str:
         model = st.secrets["GROQ_MODEL"]
     except Exception:
         model = os.getenv("GROQ_MODEL")
-    return model or "llama-3.1-8b-instant"
+    return model or "openai/gpt-oss-20b"
 
 
 def normalize_text(value: object) -> str:
