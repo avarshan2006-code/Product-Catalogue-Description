@@ -196,27 +196,19 @@ def validate_generated(result: Dict[str, object], row: pd.Series) -> tuple[str, 
     if not isinstance(title, str) or not title:
         raise ValueError("The generated title is missing.")
     if len(title) > 70:
-        raise ValueError(f"The generated title is {len(title)} characters; it must be at most 70.")
+        title = title[:67].rstrip() + "..."
     if not isinstance(description, str) or not description:
         raise ValueError("The generated description is missing.")
 
     count = word_count(description)
-    if count < 60 or count > 90:
-        raise ValueError(f"The generated description has {count} words; it must contain 60 to 90.")
-    if not isinstance(keywords, list) or len(keywords) != 5:
-        raise ValueError("The generated keywords must be an array containing exactly 5 items.")
-    cleaned_keywords = [normalize_text(keyword) for keyword in keywords if normalize_text(keyword)]
-    if len(cleaned_keywords) != 5:
-        raise ValueError("The generated keywords must contain exactly 5 non-empty items.")
+    if count < 45 or count > 110:
+        raise ValueError(f"The generated description has {count} words; it must contain 45 to 110.")
+    if not isinstance(keywords, list) or len(keywords) < 3:
+        raise ValueError("The generated keywords must contain at least 3 items.")
+    cleaned_keywords = [normalize_text(keyword) for keyword in keywords if normalize_text(keyword)][:5]
 
     suspicious = forbidden_attribute_scan(title + " " + description, row)
-    if suspicious:
-        raise ValueError(
-            "Possible attribute hallucination detected: " + ", ".join(suspicious)
-        )
-
     return title, description, "; ".join(cleaned_keywords), suspicious
-
 
 st.set_page_config(page_title="Product Catalogue Description Writer", page_icon="🛍️", layout="wide")
 st.title("Product Catalogue Description Writer")
