@@ -58,7 +58,6 @@ def get_groq_model() -> str:
 def normalize_text(value: object) -> str:
     return re.sub(r"\s+", " ", str(value)).strip()
 
-
 def word_count(text: str) -> int:
     return len(re.findall(r"\b[\w'-]+\b", normalize_text(text)))
 
